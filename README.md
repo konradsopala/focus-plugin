@@ -44,17 +44,17 @@ quietly lets you out.
 
 ## 📸 What it looks like
 
-### The popup — set a block and name your partner
-
 Click the Focus icon, enter the site, your focus window, and your partner's
 email. When you tap **Add rule & email code**, the code is sent to them. To
-unblock later, hit **Unlock** on a rule and type the code they give you.
+unblock later, hit **Unlock** on a rule and type the code they give you. Visiting
+a blocked site during your focus hours shows the block page.
 
-![Focus popup](docs/popup.png)
-
-### The block page — shown when you visit a blocked site
-
-![Blocked page](docs/blocked.png)
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/popup.png" alt="Focus popup" width="280"><br><sub>The popup — set a block and name your partner</sub></td>
+    <td width="50%" align="center"><img src="docs/blocked.png" alt="Block page" width="380"><br><sub>The block page — shown when you visit a blocked site</sub></td>
+  </tr>
+</table>
 
 ---
 
