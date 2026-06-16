@@ -25,7 +25,7 @@ a blocked site during your focus hours shows the block page.
 
 ---
 
-## Part 1 — Run the accountability backend
+## How to run backend
 
 The emailing happens on a small Node server in [`server/`](server/) that uses
 [Resend](https://resend.com) to deliver the code. You need this running for
@@ -47,12 +47,9 @@ blocks to work.
    so it's always available. Then update `API_BASE` in
    [`config.js`](config.js) to your deployed URL instead of `http://localhost:3000`.
 
-> The server stores blocks in a local `blocks.json` file — fine for personal use.
-> Swap [`server/store.js`](server/store.js) for a real database if you scale up.
-
 ---
 
-## Part 2 — Install the extension
+## Install the extension
 
 Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
 
@@ -72,7 +69,7 @@ puzzle-piece icon and the pin next to **Focus**, so it's always one click away.
 
 ---
 
-## Part 3 — Set up your first block
+## Set up your first block
 
 1. Click the **Focus** icon in your toolbar.
 2. In **Domain**, type the site to block (e.g. `reddit.com`). Leave off `www.`
@@ -110,16 +107,3 @@ during focus hours redirects it to the block page.
 **Where are my rules stored?**
 Your *rules* live in Chrome's synced storage. Only the partner's email and the
 block's code hash touch the backend.
-
-**Can I block during a window that crosses midnight?**
-Yes — set, for example, **22:00** to **06:00** and it will block overnight.
-
-**What if the server is down when I try to unblock?**
-You'll see "Can't reach the server." Verification needs the backend, so keep it
-running (or deployed) while you rely on Focus.
-
----
-
-## License
-
-ISC
