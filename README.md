@@ -27,7 +27,7 @@ The emailing happens on a small Node server in [`server/`](server/) that uses
 [Resend](https://resend.com) to deliver the code. You need this running for
 blocks to work.
 
-1. **Get a Resend API key** — sign up free at [resend.com](https://resend.com)
+1. **Get a Resend API key** - sign up free at [resend.com](https://resend.com)
    and create an API key. For quick testing you can use the built-in sender
    `onboarding@resend.dev`, which only delivers to the email address you signed
    up with. For real use, verify your own domain in Resend.
@@ -47,7 +47,7 @@ blocks to work.
 
 Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
 
-1. **Download** this repository — click **Code → Download ZIP** on GitHub and unzip
+1. **Download** this repository - click **Code → Download ZIP** on GitHub and unzip
    it, or clone it:
    ```bash
    git clone https://github.com/konradsopala/focus-plugin.git
@@ -58,7 +58,7 @@ Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
 
 ![Load unpacked in chrome://extensions](docs/install.png)
 
-That's it — the Focus icon now appears in your toolbar. Pin it by clicking the
+That's it - the Focus icon now appears in your toolbar. Pin it by clicking the
 puzzle-piece icon and the pin next to **Focus**, so it's always one click away.
 
 ## Set up your first block
@@ -66,7 +66,7 @@ puzzle-piece icon and the pin next to **Focus**, so it's always one click away.
 1. Click the **Focus** icon in your toolbar.
 2. In **Domain**, type the site to block (e.g. `reddit.com`). Leave off `www.`
    and `https://` — just the bare domain.
-3. Set **Block from** and **to** — the daily window during which the site is blocked.
+3. Set **Block from** and **to** - the daily window during which the site is blocked.
 4. Enter your **accountability partner's email** (and optionally their name).
 5. Click **Add rule & email code**. The partner is emailed the unlock code, and
    the site is now locked.
@@ -81,13 +81,13 @@ During the blocked hours, any attempt to open that site is redirected to a
 3. On a correct code, the block is removed. The code stays valid (reusable), so
    your partner doesn't need to keep generating new ones.
 
-> **Tip:** Subdomains are covered automatically — blocking `youtube.com` also
+> **Tip:** Subdomains are covered automatically - blocking `youtube.com` also
 > blocks `m.youtube.com` and `music.youtube.com`.
 
 ## FAQ
 
 **Can I see the unlock code anywhere?**
-No — by design. It's generated on the server, hashed, and emailed only to your
+No by design. It's generated on the server, hashed, and emailed only to your
 partner. The extension never receives the plaintext.
 
 **Does it block sites I already have open?**
