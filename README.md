@@ -9,39 +9,6 @@ hold the key.
 
 ---
 
-## Features
-
-- **Time-based blocking** — block sites only during specific hours (e.g. 9 AM–5 PM)
-- **Overnight windows** — supports ranges that cross midnight (e.g. 10 PM–6 AM)
-- **Accountability partner** — a partner is emailed the unlock code; **you never see it**
-- **Code-gated unlock** — the only way out is the code your partner holds
-- **Synced rules** — your rules follow you across devices via Chrome sync
-- **Encouraging block page** — a friendly nudge instead of a dead end
-
----
-
-## How accountability works
-
-```
-You add a block ──▶ Backend generates a code ──▶ Code is emailed to your partner
-                          │                                     │
-                  stores only a HASH                   you NEVER see it
-                          │                                     │
-You want to unblock ──▶ enter the code your partner gives you ──▶ verified ──▶ unblocked
-```
-
-The unlock code is created on the server, and **only a hash of it is stored** —
-the plaintext is sent straight to your partner's inbox and never returned to the
-extension. That's what makes the block real: there's no button in the UI that
-quietly lets you out.
-
-> **Honest caveat:** this is *accountability-ware*, not hard security. A
-> determined person can still disable the whole extension from
-> `chrome://extensions`. The value is the friction plus a partner who knows
-> you committed — not cryptographic enforcement.
-
----
-
 ## What it looks like
 
 Click the Focus icon, enter the site, your focus window, and your partner's
