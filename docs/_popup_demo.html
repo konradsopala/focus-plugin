@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Popup preview</title>
+  <link rel="stylesheet" href="../popup/popup.css" />
+  <style>
+    html, body { width: 100%; background: #e5e7eb; }
+    .frame {
+      width: 320px;
+      margin: 24px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.18);
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="header"><span class="logo">🎯 Focus</span></div>
+
+    <div class="add-rule">
+      <h3>Add a blocked site</h3>
+      <div class="field">
+        <label>Domain</label>
+        <input type="text" placeholder="e.g. reddit.com" />
+      </div>
+      <div class="field row">
+        <div><label>Block from</label><input type="time" value="09:00" /></div>
+        <div><label>to</label><input type="time" value="17:00" /></div>
+      </div>
+      <div class="field">
+        <label>Accountability partner's email</label>
+        <input type="email" placeholder="partner@example.com" />
+      </div>
+      <div class="field">
+        <label>Partner's name <span class="optional">(optional)</span></label>
+        <input type="text" placeholder="e.g. Alex" />
+      </div>
+      <p class="hint">Your partner is emailed the unlock code. You won't see it — that's the point.</p>
+      <button id="addBtn">Add rule &amp; email code</button>
+    </div>
+
+    <div class="rules-section">
+      <h3>Active rules</h3>
+      <ul id="ruleList">
+        <li class="rule-item">
+          <div class="rule-main">
+            <div class="rule-info">
+              <div class="rule-domain">reddit.com</div>
+              <div class="rule-time">9:00 AM – 5:00 PM</div>
+              <div class="rule-partner">🔒 Held by Alex</div>
+            </div>
+            <button class="unlock-btn">Unlock</button>
+          </div>
+        </li>
+        <li class="rule-item">
+          <div class="rule-main">
+            <div class="rule-info">
+              <div class="rule-domain">youtube.com</div>
+              <div class="rule-time">8:00 AM – 6:00 PM</div>
+              <div class="rule-partner">🔒 Held by jordan@example.com</div>
+            </div>
+            <button class="unlock-btn">Unlock</button>
+          </div>
+          <div class="unlock-row">
+            <input type="text" class="code-input" placeholder="Enter code from partner" value="TQH2U54A" />
+            <button class="confirm-btn">Confirm</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Focus</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <span class="logo">🎯 Focus</span>
+  </div>
+
+  <div class="add-rule">
+    <h3>Add a blocked site</h3>
+    <div class="field">
+      <label>Domain</label>
+      <input id="domain" type="text" placeholder="e.g. reddit.com" />
+    </div>
+    <div class="field row">
+      <div>
+        <label>Block from</label>
+        <input id="startTime" type="time" value="09:00" />
+      </div>
+      <div>
+        <label>to</label>
+        <input id="endTime" type="time" value="17:00" />
+      </div>
+    </div>
+    <div class="field">
+      <label>Accountability partner's email</label>
+      <input id="partnerEmail" type="email" placeholder="partner@example.com" />
+    </div>
+    <div class="field">
+      <label>Partner's name <span class="optional">(optional)</span></label>
+      <input id="partnerName" type="text" placeholder="e.g. Alex" />
+    </div>
+    <p class="hint">Your partner is emailed the unlock code. You won't see it — that's the point.</p>
+    <button id="addBtn">Add rule &amp; email code</button>
+    <p id="error" class="error hidden"></p>
+    <p id="success" class="success hidden"></p>
+  </div>
+
+  <div class="rules-section">
+    <h3>Active rules</h3>
+    <ul id="ruleList"></ul>
+    <p id="empty" class="muted">No rules yet. Add one above.</p>
+  </div>
+
+  <script src="../config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
