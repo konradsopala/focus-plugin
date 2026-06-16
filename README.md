@@ -1,4 +1,4 @@
-# Focus — Website Blocker with an Accountability Partner
+# Focus - Website Blocker with an Accountability Partner
 
 A Chrome extension that blocks distracting websites during the hours you set —
 but with a twist that makes it actually stick: **you can't unblock a site
@@ -6,8 +6,6 @@ yourself.** When you create a block, an *accountability partner* of your choosin
 is emailed a secret unlock code. The only way to lift the block early is to ask
 them for that code. If you're going to lock yourself out, someone else should
 hold the key.
-
----
 
 ## What it looks like
 
@@ -22,8 +20,6 @@ a blocked site during your focus hours shows the block page.
     <td width="50%" align="center"><img src="docs/blocked.png" alt="Block page" width="380"><br><sub>The block page — shown when you visit a blocked site</sub></td>
   </tr>
 </table>
-
----
 
 ## How to run backend
 
@@ -47,8 +43,6 @@ blocks to work.
    so it's always available. Then update `API_BASE` in
    [`config.js`](config.js) to your deployed URL instead of `http://localhost:3000`.
 
----
-
 ## Install the extension
 
 Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
@@ -66,8 +60,6 @@ Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
 
 That's it — the Focus icon now appears in your toolbar. Pin it by clicking the
 puzzle-piece icon and the pin next to **Focus**, so it's always one click away.
-
----
 
 ## Set up your first block
 
@@ -91,8 +83,6 @@ During the blocked hours, any attempt to open that site is redirected to a
 
 > **Tip:** Subdomains are covered automatically — blocking `youtube.com` also
 > blocks `m.youtube.com` and `music.youtube.com`.
-
----
 
 ## FAQ
 
