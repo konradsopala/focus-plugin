@@ -1,4 +1,4 @@
-# 🎯 Focus — Website Blocker with an Accountability Partner
+# Focus — Website Blocker with an Accountability Partner
 
 A Chrome extension that blocks distracting websites during the hours you set —
 but with a twist that makes it actually stick: **you can't unblock a site
@@ -9,18 +9,18 @@ hold the key.
 
 ---
 
-## ✨ Features
+## Features
 
-- ⏰ **Time-based blocking** — block sites only during specific hours (e.g. 9 AM–5 PM)
-- 🌙 **Overnight windows** — supports ranges that cross midnight (e.g. 10 PM–6 AM)
-- 🔒 **Accountability partner** — a partner is emailed the unlock code; **you never see it**
-- 🔑 **Code-gated unlock** — the only way out is the code your partner holds
-- ☁️ **Synced rules** — your rules follow you across devices via Chrome sync
-- 💪 **Encouraging block page** — a friendly nudge instead of a dead end
+- **Time-based blocking** — block sites only during specific hours (e.g. 9 AM–5 PM)
+- **Overnight windows** — supports ranges that cross midnight (e.g. 10 PM–6 AM)
+- **Accountability partner** — a partner is emailed the unlock code; **you never see it**
+- **Code-gated unlock** — the only way out is the code your partner holds
+- **Synced rules** — your rules follow you across devices via Chrome sync
+- **Encouraging block page** — a friendly nudge instead of a dead end
 
 ---
 
-## 🧠 How accountability works
+## How accountability works
 
 ```
 You add a block ──▶ Backend generates a code ──▶ Code is emailed to your partner
@@ -35,30 +35,30 @@ the plaintext is sent straight to your partner's inbox and never returned to the
 extension. That's what makes the block real: there's no button in the UI that
 quietly lets you out.
 
-> ⚠️ **Honest caveat:** this is *accountability-ware*, not hard security. A
+> **Honest caveat:** this is *accountability-ware*, not hard security. A
 > determined person can still disable the whole extension from
 > `chrome://extensions`. The value is the friction plus a partner who knows
 > you committed — not cryptographic enforcement.
 
 ---
 
-## 📸 What it looks like
-
-### The popup — set a block and name your partner
+## What it looks like
 
 Click the Focus icon, enter the site, your focus window, and your partner's
 email. When you tap **Add rule & email code**, the code is sent to them. To
-unblock later, hit **Unlock** on a rule and type the code they give you.
+unblock later, hit **Unlock** on a rule and type the code they give you. Visiting
+a blocked site during your focus hours shows the block page.
 
-![Focus popup](docs/popup.png)
-
-### The block page — shown when you visit a blocked site
-
-![Blocked page](docs/blocked.png)
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/popup.png" alt="Focus popup" width="280"><br><sub>The popup — set a block and name your partner</sub></td>
+    <td width="50%" align="center"><img src="docs/blocked.png" alt="Block page" width="380"><br><sub>The block page — shown when you visit a blocked site</sub></td>
+  </tr>
+</table>
 
 ---
 
-## 🧰 Part 1 — Run the accountability backend
+## Part 1 — Run the accountability backend
 
 The emailing happens on a small Node server in [`server/`](server/) that uses
 [Resend](https://resend.com) to deliver the code. You need this running for
@@ -85,7 +85,7 @@ blocks to work.
 
 ---
 
-## 🚀 Part 2 — Install the extension
+## Part 2 — Install the extension
 
 Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
 
@@ -101,13 +101,13 @@ Focus isn't on the Chrome Web Store yet, so you load it manually (~30 seconds):
 ![Load unpacked in chrome://extensions](docs/install.png)
 
 That's it — the Focus icon now appears in your toolbar. Pin it by clicking the
-🧩 puzzle icon and the pin next to **Focus**, so it's always one click away.
+puzzle-piece icon and the pin next to **Focus**, so it's always one click away.
 
 ---
 
-## 🛠️ Part 3 — Set up your first block
+## Part 3 — Set up your first block
 
-1. Click the **🎯 Focus** icon in your toolbar.
+1. Click the **Focus** icon in your toolbar.
 2. In **Domain**, type the site to block (e.g. `reddit.com`). Leave off `www.`
    and `https://` — just the bare domain.
 3. Set **Block from** and **to** — the daily window during which the site is blocked.
@@ -130,7 +130,7 @@ During the blocked hours, any attempt to open that site is redirected to a
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 **Can I see the unlock code anywhere?**
 No — by design. It's generated on the server, hashed, and emailed only to your
@@ -153,6 +153,6 @@ running (or deployed) while you rely on Focus.
 
 ---
 
-## 📄 License
+## License
 
 ISC
