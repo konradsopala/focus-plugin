@@ -11,19 +11,19 @@ for (const size of sizes) {
   const ctx = canvas.getContext("2d");
 
   // Background circle
-  ctx.fillStyle = "#4f46e5";
+  ctx.fillStyle = "#000000";
   ctx.beginPath();
   ctx.arc(size / 2, size / 2, size / 2, 0, Math.PI * 2);
   ctx.fill();
 
-  // Target emoji approximation: concentric rings
+  // Target mark: concentric rings (monochrome / Vercel-style)
   const cx = size / 2;
   const cy = size / 2;
   const rings = [
-    { r: size * 0.42, color: "white" },
-    { r: size * 0.30, color: "#4f46e5" },
-    { r: size * 0.18, color: "white" },
-    { r: size * 0.08, color: "#4f46e5" },
+    { r: size * 0.42, color: "#ffffff" },
+    { r: size * 0.30, color: "#000000" },
+    { r: size * 0.18, color: "#ffffff" },
+    { r: size * 0.08, color: "#000000" },
   ];
 
   for (const ring of rings) {

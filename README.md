@@ -153,33 +153,6 @@ running (or deployed) while you rely on Focus.
 
 ---
 
-## 🧩 How it works
-
-| Path | Role |
-|------|------|
-| `manifest.json` | Extension configuration (Manifest V3) |
-| `background.js` | Service worker that intercepts navigation and applies rules |
-| `popup/` | The toolbar popup UI (add rules, unlock with code) |
-| `config.js` | Backend URL the extension talks to |
-| `blocked.html` | The page shown when a site is blocked |
-| `server/` | Node + Resend backend that emails codes and verifies them |
-| `icons/` | Toolbar icons |
-
-The service worker listens for navigation events, checks the destination domain
-against your enabled rules, and — if the current time falls inside a rule's
-window — redirects the tab to the block page. Creating and lifting a block both
-go through the backend so the unlock code can stay hidden from you.
-
-### Backend API
-
-| Endpoint | Purpose |
-|----------|---------|
-| `POST /api/blocks` | Generates a code, emails it to the partner, stores the hash. Returns a `blockId` (never the code). |
-| `POST /api/blocks/:id/verify` | Checks a submitted code against the stored hash. Returns `{ valid }`. |
-| `GET /health` | Liveness check. |
-
----
-
 ## 📄 License
 
 ISC
